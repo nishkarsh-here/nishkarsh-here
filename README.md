@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=165&section=header&text=Nishkarsh%20Khandelwal&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%E2%80%A2%20AI%20%26%20Data%20Science%20%E2%80%A2%20ML%20Enthusiast&descAlignY=58&descSize=16&descColor=a8d8a8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,30&amp;height=165&amp;section=header&amp;text=Nishkarsh%20Khandelwal&amp;fontSize=40&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Data%20Analyst%20%E2%80%A2%20AI%20and%20Data%20Science%20%E2%80%A2%20ML%20Enthusiast&amp;descAlignY=58&amp;descSize=16&amp;descColor=a8d8a8" width="100%"/>
 
 </div>
 
@@ -51,6 +51,7 @@ class NishkarshKhandelwal:
 **Machine Learning & Computer Vision**
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=5C3EE8)
+![YOLOv9](https://img.shields.io/badge/YOLOv9-0D1117?style=flat-square&logoColor=white)
 ![Computer Vision](https://img.shields.io/badge/Computer_Vision-0D1117?style=flat-square&logo=opencv&logoColor=5C3EE8)
 
 **Cloud & Tools**
@@ -77,52 +78,52 @@ class NishkarshKhandelwal:
 **Data Analyst Intern — Infosys Springboard** *(Sep 2025 – Nov 2025)*
 
 - Analyzed **9,000+ screen-time records** using Python & Excel to identify user behavior trends
-- - Performed data cleaning, feature engineering, and exploratory data analysis at scale
-  - - Built interactive **Power BI dashboards** consumed by business stakeholders for strategic decisions
-   
-    - ---
+- Performed data cleaning, feature engineering, and exploratory data analysis at scale
+- Built interactive **Power BI dashboards** consumed by business stakeholders for strategic decisions
 
-    ## 🎖️ Certifications
+---
 
-    ![AWS](https://img.shields.io/badge/AWS_Cloud_Fundamentals-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
-    ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-    ![Python](https://img.shields.io/badge/Python_Programming-3776AB?style=flat-square&logo=python&logoColor=white)
-    ![Agile](https://img.shields.io/badge/Agile_SDLC-0052CC?style=flat-square&logo=jira&logoColor=white)
+## 🎖️ Certifications
 
-    ---
+![AWS](https://img.shields.io/badge/AWS_Cloud_Fundamentals-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python_Programming-3776AB?style=flat-square&logo=python&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile_SDLC-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-    ## 📊 GitHub Stats
+---
 
-    <div align="center">
-      <img height="165" src="https://github-readme-stats.vercel.app/api?username=nishkarsh-here&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=7ed4ad&icon_color=7ed4ad&text_color=8b949e" />
-        <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishkarsh-here&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=7ed4ad&text_color=8b949e&langs_count=6" />
-    </div>div>
+## 📊 GitHub Stats
 
-    <div align="center">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishkarsh-here&theme=github-compact&hide_border=true&bg_color=0d1117&color=7ed4ad&line=2ea043&point=7ed4ad&area=true&area_color=2ea043" width="100%" />
-    </div>div>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nishkarsh-here&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;bg_color=0d1117&amp;title_color=7ed4ad&amp;icon_color=7ed4ad&amp;text_color=8b949e" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishkarsh-here&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=7ed4ad&amp;text_color=8b949e&amp;langs_count=6" />
+</div>
 
-    ---
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishkarsh-here&amp;theme=github-compact&amp;hide_border=true&amp;bg_color=0d1117&amp;color=7ed4ad&amp;line=2ea043&amp;point=7ed4ad&amp;area=true&amp;area_color=2ea043" width="100%" />
+</div>
 
-    ## 🌱 Beyond the Code
+---
 
-    - 🔬 **Ongoing Research** — Emotional Intelligence & Empathy in LLMs
-    - - ✍️ **Technical Writer** — Articles on AI, Data Science & Hugging Face
-      - - 🤝 **Rotaract Club** — Community service & social impact
-       
-        - ---
+## 🌱 Beyond the Code
 
-        ## 📬 Let's Connect
+- 🔬 **Ongoing Research** — Emotional Intelligence & Empathy in LLMs
+- ✍️ **Technical Writer** — Articles on AI, Data Science & Hugging Face
+- 🤝 **Rotaract Club** — Community service & social impact
 
-        <div align="center">
+---
 
-        [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishkarsh-khandelwal/)
-        [![Gmail](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khandelwalnishkarsh302@gmail.com)
+## 📬 Let's Connect
 
-        </div>
+<div align="center">
 
-        <br/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishkarsh-khandelwal/)
+[![Gmail](https://img.shields.io/badge/Email-Reach%20Out-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khandelwalnishkarsh302@gmail.com)
 
-        <div align="center">
-          <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=100&section=footer" width="100%"/>
-        </div>div>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,30&amp;height=100&amp;section=footer" width="100%"/>
+</div>
